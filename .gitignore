@@ -1,0 +1,17 @@
+# Local editor and OS files
+.DS_Store
+Thumbs.db
+
+# Never publish local implementation or generated dependency state here
+node_modules/
+.git/
+.env
+.env.*
+*.log
+coverage/
+dist/
+src/
+test/
+simulations/
+ui/
+package-lock.json

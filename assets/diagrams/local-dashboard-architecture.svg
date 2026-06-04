@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="430" viewBox="0 0 1120 430" role="img" aria-labelledby="title desc">
+  <title id="title">Local dashboard architecture</title>
+  <desc id="desc">A localhost read-only dashboard displays local audit, validation, policy, and deferred-action state.</desc>
+  <defs>
+    <style>
+      .bg { fill: #f8fafc; }
+      .box { fill: #ffffff; stroke: #1f2937; stroke-width: 2; rx: 8; }
+      .ui { fill: #e0f2fe; stroke: #0369a1; stroke-width: 2; rx: 8; }
+      .store { fill: #ecfdf5; stroke: #047857; stroke-width: 2; rx: 8; }
+      .text { font-family: Inter, Arial, sans-serif; fill: #111827; font-size: 20px; font-weight: 700; }
+      .sub { font-family: Inter, Arial, sans-serif; fill: #374151; font-size: 15px; }
+      .arrow { stroke: #475569; stroke-width: 2.5; marker-end: url(#arrow); }
+    </style>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#475569" />
+    </marker>
+  </defs>
+  <rect class="bg" width="1120" height="430" />
+  <rect class="box" x="60" y="82" width="220" height="104" />
+  <text class="text" x="170" y="124" text-anchor="middle">Local Events</text>
+  <text class="sub" x="170" y="152" text-anchor="middle">audit, validation, defer state</text>
+  <line class="arrow" x1="280" y1="134" x2="365" y2="134" />
+  <rect class="store" x="385" y="82" width="250" height="104" />
+  <text class="text" x="510" y="124" text-anchor="middle">Local Read Model</text>
+  <text class="sub" x="510" y="152" text-anchor="middle">sanitized summaries only</text>
+  <line class="arrow" x1="635" y1="134" x2="720" y2="134" />
+  <rect class="ui" x="740" y="82" width="300" height="104" />
+  <text class="text" x="890" y="124" text-anchor="middle">Read-only Dashboard</text>
+  <text class="sub" x="890" y="152" text-anchor="middle">localhost UI, no mutation endpoint</text>
+  <rect class="box" x="210" y="270" width="700" height="76" />
+  <text class="text" x="560" y="302" text-anchor="middle">Public mirror media uses mock/demo data only</text>
+  <text class="sub" x="560" y="328" text-anchor="middle">reviewed public-safe mock media and documentation only</text>
+</svg>

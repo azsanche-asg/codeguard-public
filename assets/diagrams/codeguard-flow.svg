@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="360" viewBox="0 0 1180 360" role="img" aria-labelledby="title desc">
+  <title id="title">CodeGuard high-level flow</title>
+  <desc id="desc">A coding agent proposes an action, CodeGuard evaluates policy and risk checks, and only authorized actions reach the execution environment.</desc>
+  <defs>
+    <style>
+      .bg { fill: #f8fafc; }
+      .box { fill: #ffffff; stroke: #1f2937; stroke-width: 2; rx: 8; }
+      .gate { fill: #e0f2fe; stroke: #0369a1; stroke-width: 2; rx: 8; }
+      .exec { fill: #ecfdf5; stroke: #047857; stroke-width: 2; rx: 8; }
+      .text { font-family: Inter, Arial, sans-serif; fill: #111827; font-size: 22px; font-weight: 700; }
+      .sub { font-family: Inter, Arial, sans-serif; fill: #374151; font-size: 16px; }
+      .arrow { stroke: #334155; stroke-width: 3; marker-end: url(#arrow); }
+    </style>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#334155" />
+    </marker>
+  </defs>
+  <rect class="bg" x="0" y="0" width="1180" height="360" />
+  <rect class="box" x="48" y="105" width="190" height="120" />
+  <text class="text" x="143" y="152" text-anchor="middle">Coding Agent</text>
+  <text class="sub" x="143" y="184" text-anchor="middle">plans local work</text>
+  <line class="arrow" x1="248" y1="165" x2="335" y2="165" />
+  <rect class="box" x="350" y="105" width="205" height="120" />
+  <text class="text" x="452" y="148" text-anchor="middle">Proposed Action</text>
+  <text class="sub" x="452" y="180" text-anchor="middle">file, command, git,</text>
+  <text class="sub" x="452" y="202" text-anchor="middle">validation, release</text>
+  <line class="arrow" x1="565" y1="165" x2="655" y2="165" />
+  <rect class="gate" x="670" y="78" width="250" height="174" />
+  <text class="text" x="795" y="126" text-anchor="middle">CodeGuard</text>
+  <text class="sub" x="795" y="160" text-anchor="middle">policy, context, freshness,</text>
+  <text class="sub" x="795" y="182" text-anchor="middle">git, validation, risk checks</text>
+  <text class="sub" x="795" y="215" text-anchor="middle">PROCEED / DEFER / ESCALATE / BLOCK</text>
+  <line class="arrow" x1="930" y1="165" x2="1020" y2="165" />
+  <rect class="exec" x="1035" y="105" width="105" height="120" />
+  <text class="text" x="1088" y="148" text-anchor="middle">Run</text>
+  <text class="sub" x="1088" y="180" text-anchor="middle">only if</text>
+  <text class="sub" x="1088" y="202" text-anchor="middle">authorized</text>
+</svg>

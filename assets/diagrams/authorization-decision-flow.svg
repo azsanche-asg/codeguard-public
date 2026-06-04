@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="620" viewBox="0 0 1120 620" role="img" aria-labelledby="title desc">
+  <title id="title">Authorization decision flow</title>
+  <desc id="desc">CodeGuard checks boundary, sensitivity, context, validation, and landing risk before returning a deterministic decision.</desc>
+  <defs>
+    <style>
+      .bg { fill: #fbfbf9; }
+      .step { fill: #ffffff; stroke: #334155; stroke-width: 2; rx: 8; }
+      .decision { fill: #f1f5f9; stroke: #0f172a; stroke-width: 2; rx: 8; }
+      .proceed { fill: #dcfce7; stroke: #15803d; }
+      .defer { fill: #fef3c7; stroke: #b45309; }
+      .escalate { fill: #ffedd5; stroke: #c2410c; }
+      .block { fill: #fee2e2; stroke: #b91c1c; }
+      .text { font-family: Inter, Arial, sans-serif; fill: #111827; font-size: 18px; font-weight: 700; }
+      .sub { font-family: Inter, Arial, sans-serif; fill: #374151; font-size: 14px; }
+      .arrow { stroke: #475569; stroke-width: 2.5; marker-end: url(#arrow); }
+    </style>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#475569" />
+    </marker>
+  </defs>
+  <rect class="bg" width="1120" height="620" />
+  <rect class="step" x="70" y="60" width="220" height="88" />
+  <text class="text" x="180" y="96" text-anchor="middle">Normalize Action</text>
+  <text class="sub" x="180" y="122" text-anchor="middle">typed local proposal</text>
+  <line class="arrow" x1="290" y1="104" x2="370" y2="104" />
+  <rect class="step" x="390" y="60" width="250" height="88" />
+  <text class="text" x="515" y="96" text-anchor="middle">Boundary Checks</text>
+  <text class="sub" x="515" y="122" text-anchor="middle">workspace and sensitive paths</text>
+  <line class="arrow" x1="640" y1="104" x2="720" y2="104" />
+  <rect class="block" x="740" y="60" width="230" height="88" />
+  <text class="text" x="855" y="96" text-anchor="middle">BLOCK</text>
+  <text class="sub" x="855" y="122" text-anchor="middle">critical or prohibited risk</text>
+
+  <line class="arrow" x1="515" y1="148" x2="515" y2="220" />
+  <rect class="step" x="390" y="232" width="250" height="88" />
+  <text class="text" x="515" y="268" text-anchor="middle">Context Freshness</text>
+  <text class="sub" x="515" y="294" text-anchor="middle">read-before-write and related context</text>
+  <line class="arrow" x1="390" y1="276" x2="300" y2="276" />
+  <rect class="defer" x="70" y="232" width="220" height="88" />
+  <text class="text" x="180" y="268" text-anchor="middle">DEFER</text>
+  <text class="sub" x="180" y="294" text-anchor="middle">gather evidence, then retry</text>
+
+  <line class="arrow" x1="515" y1="320" x2="515" y2="392" />
+  <rect class="step" x="390" y="404" width="250" height="88" />
+  <text class="text" x="515" y="440" text-anchor="middle">Git And Validation</text>
+  <text class="sub" x="515" y="466" text-anchor="middle">branch, commit, release gates</text>
+  <line class="arrow" x1="640" y1="448" x2="720" y2="448" />
+  <rect class="escalate" x="740" y="404" width="230" height="88" />
+  <text class="text" x="855" y="440" text-anchor="middle">ESCALATE</text>
+  <text class="sub" x="855" y="466" text-anchor="middle">human review required</text>
+
+  <line class="arrow" x1="515" y1="492" x2="515" y2="540" />
+  <rect class="proceed" x="390" y="548" width="250" height="54" />
+  <text class="text" x="515" y="582" text-anchor="middle">PROCEED when checks pass</text>
+</svg>
